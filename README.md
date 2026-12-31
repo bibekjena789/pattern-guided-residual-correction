@@ -6,6 +6,13 @@ Bibek Jena · Research software and working proposal · Version 0.1.0
 
 [Research proposal (PDF)](paper/Research_Proposal.pdf) | [Editable proposal (Word)](paper/Research_Proposal.docx) | [Master experiment notebook](notebooks/Master_All_10.ipynb) | [Combined result plots](graphs/graphs.pdf) | [Verification record](verification/verification.json)
 
+## Research Links
+
+- [Published Research — Zenodo](https://doi.org/10.5281/zenodo.25830544)
+- [ORCID — Bibek Jena](https://orcid.org/0009-0003-8769-9431)
+- [Research Website](https://bibekjena.dev/residual-correction.html)
+
+
 > Research status: an exploratory working proposal, not a peer-reviewed paper. Aggregate checks have passed; independent raw-data replication and verification of originality remain outstanding.
 
 ## Research problem
