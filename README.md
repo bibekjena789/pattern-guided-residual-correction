@@ -1,6 +1,6 @@
 # Pattern-Guided Residual Correction
 
-**An exploratory benchmark for regression with nonlinear error structures**
+**An exploratory benchmark for regression with nonlinear error structures** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25830543.svg)](https://doi.org/10.5281/zenodo.25830543)
 
 Bibek Jena · Research software and working proposal · Version 0.1.0
 
