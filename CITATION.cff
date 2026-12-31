@@ -1,16 +1,43 @@
 cff-version: 1.2.0
-message: "If you use this software or benchmark, please cite this version and identify the datasets used."
-type: software
+message: "If you use this research or software, please cite the associated research report."
+
 title: "Pattern-Guided Residual Correction for Regression with Nonlinear Error Structures"
+
+type: software
+
 authors:
-  - family-names: Jena
-    given-names: Bibek
+  - given-names: Bibek
+    family-names: Jena
+    orcid: "https://orcid.org/0009-0003-8769-9431"
+    affiliation: "Independent Researcher, India"
+
 version: "0.1.0"
-abstract: "An exploratory benchmark of fixed-RMSE and probability-weighted residual correction compared with ordinary least squares, Lasso and Ridge on ten public datasets."
-keywords:
-  - machine-learning
-  - regression
-  - residual-correction
-  - regularization
-  - reproducibility
+date-released: 2026-12-31
+
+repository-code: "https://github.com/bibekjena789/pattern-guided-residual-correction"
+url: "https://bibekjena.dev/residual-correction.html"
+
 license: MIT
+
+keywords:
+  - Machine Learning
+  - Regression Analysis
+  - Residual Analysis
+  - Pattern-Guided Residual Correction
+  - Nonlinear Regression
+  - Predictive Modeling
+  - Statistical Learning
+  - Regularization
+
+preferred-citation:
+  type: report
+  title: "Pattern-Guided Residual Correction for Regression with Nonlinear Error Structures"
+  authors:
+    - given-names: Bibek
+      family-names: Jena
+      orcid: "https://orcid.org/0009-0003-8769-9431"
+  year: 2026
+  month: 12
+  version: "0.1.0"
+  doi: "10.5281/zenodo.25830544"
+  url: "https://doi.org/10.5281/zenodo.25830544"
